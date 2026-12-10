@@ -147,6 +147,8 @@ Agents never close these:
 - the physician's role as her accuser;
 - the physician's link with the clinic's owner;
 - whose child's hand appears on her fogged window (Lingerlace).
+- what was on the torn-out Page VII; she does not remember tearing it out;
+- who planted Tihorost at the clinic's back door and left the red thread (Tihorost).
 
 ## New plants (Monday agent)
 Every new plant is an order from a rich client in 1551, without name or title ("a merchant", "a widow", "a young wife"): what they wanted, what she made (set into a mount, named, never a recipe), how it ended. It takes something from her. It never reveals the backstory and never closes an open thread. The clinic appears from Page III on.

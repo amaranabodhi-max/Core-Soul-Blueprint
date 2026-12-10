@@ -1,4 +1,4 @@
-# Herbarium of the Forgotten Witch — Page VIII: FEATHERWAKE
+# Herbarium of the Forgotten Witch — Page X: FEATHERWAKE
 Status: draft (2026-11-30), waiting for Ruta's word; nothing generated or published. Vertical 9:16, 45 s (as asked for this draft; CANON's guide is 60–80 s, so the beats can be stretched if Ruta wants). English final text. On-page text is added in CapCut (animated handwriting), never in the prompt. CANON.md wins over this file.
 
 ## Anchors (use in every prompt)
@@ -61,7 +61,7 @@ FEATHERWAKE, Levaria aurea; folk names: the Ribbon Flower, the Old Lady's Feathe
 - What became of the old lady after that evening stays unsaid. No open thread is touched.
 
 ## Book sheet
-- Number & name: VIII. Featherwake — Levaria aurea
+- Number & name: X. Featherwake — Levaria aurea
 - Planet: Jupiter · Moon: Waxing Gibbous
 - Pentacle: The Pentacle of the Open Hand — "What weighs nothing, nothing holds."
 - Habitat: Grows on the tops of old stone walls and high barn roofs, where nothing heavy can climb.

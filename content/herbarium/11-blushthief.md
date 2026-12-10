@@ -1,4 +1,4 @@
-# Herbarium of the Forgotten Witch — Page IX: BLUSHTHIEF
+# Herbarium of the Forgotten Witch — Page XI: BLUSHTHIEF
 Status: draft (2026-12-07), waiting for Ruta's word; nothing generated or published. Vertical 9:16, 45 s (as asked for this draft; CANON's guide is 60–80 s, so the beats can be stretched if Ruta wants). English final text. On-page text is added in CapCut (animated handwriting), never in the prompt. CANON.md wins over this file.
 
 ## Anchors (use in every prompt)
@@ -62,7 +62,7 @@ BLUSHTHIEF, Rubora furtiva; folk names: the Living Rouge, the Grey Garden, the B
 - What became of the merchant's daughter after the portrait stays unsaid. No open thread is touched.
 
 ## Book sheet
-- Number & name: IX. Blushthief — Rubora furtiva
+- Number & name: XI. Blushthief — Rubora furtiva
 - Planet: Mars · Moon: Full Moon
 - Pentacle: The Pentacle of the Borrowed Red — "No colour is given. Every colour is taken."
 - Habitat: Grows in grey places — ash heaps, fallen stone walls, burnt moor under fog — the only thing there that can turn red.

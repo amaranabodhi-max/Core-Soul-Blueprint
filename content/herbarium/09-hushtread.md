@@ -1,5 +1,5 @@
-# Herbarium of the Forgotten Witch — Page VII: HUSHTREAD
-Status: draft (2026-11-23), waiting for Ruta's word; nothing generated or published. Vertical 9:16, 45 s (as asked for this draft; CANON's guide is 60–80 s, so the beats can be stretched if Ruta wants). English final text. On-page text is added in CapCut (animated handwriting), never in the prompt. CANON.md wins over this file.
+# Herbarium of the Forgotten Witch — Page IX: HUSHTREAD
+Status: planned (renumbered VII → IX on 2026-12-10). Ruta approved it as the next episode; a 90-second version (with the father at the gate and silent footsteps) is being written in chat. Nothing generated or published yet. Vertical 9:16, 45 s (as asked for this draft; CANON's guide is 60–80 s, so the beats can be stretched if Ruta wants). English final text. On-page text is added in CapCut (animated handwriting), never in the prompt. CANON.md wins over this file.
 
 ## Anchors (use in every prompt)
 - STYLE TAIL (present): photorealistic, live handheld camera, present day, natural light, realistic skin texture, one barely noticeable impossible detail, no glow, vertical 9:16
@@ -61,7 +61,7 @@ HUSHTREAD, Vestigium tacitum; folk names: the Snow-Walker, Runaway's Sole, the U
 - Where the daughter wanted to go stays unsaid. No open thread is touched.
 
 ## Book sheet
-- Number & name: VII. Hushtread — Vestigium tacitum
+- Number & name: IX. Hushtread — Vestigium tacitum
 - Planet: Mercury · Moon: Last Quarter
 - Pentacle: The Pentacle of the Unwritten Path — "Who leaves no trace, leaves nowhere."
 - Habitat: Creeps under old stone walls at the edge of the moor, and flowers only beneath fresh snow.
