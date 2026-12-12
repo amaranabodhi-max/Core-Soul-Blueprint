@@ -83,6 +83,7 @@ Fixed reference images, attached to every generation of her:
 - **Ending of every video:** a blank page, a new plant bleeds through, *"See you on Monday."*
 - **Numbering:** `NN-name.md`, one row per page in `INDEX.md`.
 - **All channel text is in English.**
+- **Šnarvė, the Forgotten Tongue of Herbs:** Madame's whispered language (see `shnarve.md`). Every plant has three names: folk, Latin, and a true name in Šnarvė, written on its book sheet in the fourth ink (pale grey-green), never translated on the page. Agents use only words from `shnarve.md` and never invent new ones.
 
 ## Lessons from the finished episodes (Monday agent)
 - **The first 3 seconds** carry the strongest or most impossible event of the episode, with large on-screen text. The truth of the period does not go in the hook; it comes right after it.
