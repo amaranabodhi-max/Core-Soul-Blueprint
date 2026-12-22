@@ -84,6 +84,8 @@ Fixed reference images, attached to every generation of her:
 - **Numbering:** `NN-name.md`, one row per page in `INDEX.md`.
 - **All channel text is in English.**
 - **Šnarvė, the Forgotten Tongue of Herbs:** Madame's whispered language (see `shnarve.md`). Every plant has three names: folk, Latin, and a true name in Šnarvė, written on its book sheet in the fourth ink (pale grey-green), never translated on the page. Agents use only words from `shnarve.md` and never invent new ones.
+- **The healer's mark** (from Page X on): a thin drawing like roots under the skin on the inside of her wrist, a stem with fine branches, dark grey-green. Not a tattoo, not a burn, and it never glows. In 1551 it is clear, and it darkens like veins in the cold when she speaks Šnarvė (`refs/healers-mark-1551.png`). Now it is pale as an old scar and she hides it under the cardigan sleeve (`refs/healers-mark-now.png`). It grows a new branch with each plant that takes something from her. Always use the two reference images; the branches are never counted aloud or in text.
+- **Those under the roots:** never shown whole, only eyes in the dark, small grey fingers and a whisper in Šnarvė.
 
 ## Lessons from the finished episodes (Monday agent)
 - **The first 3 seconds** carry the strongest or most impossible event of the episode, with large on-screen text. The truth of the period does not go in the hook; it comes right after it.

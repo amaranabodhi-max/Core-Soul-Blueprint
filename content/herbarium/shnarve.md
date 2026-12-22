@@ -33,18 +33,27 @@ Pale grey-green, as if made of bog water, crushed leaves and ash. Only true name
 | let go | Laisk | LAISK |
 | follow | Sekra | SEK-ra |
 | without | Nė | NEH |
-| me / after me | mi | MEE |
+| I, me / after me | mi | MEE |
+| open (command) | Ilšvėra | ilsh-VEH-ra |
+| to come | vēla | VEH-la |
+| child ("for the child": nelvės) | Nelvė | NEL-veh |
+| payment, offering | Dovara | do-VA-ra |
+| what | Kā | KAH |
 
 Corrections to Nayara's first list (2026-12-12): *Šakra* → **Šaknė** (sounded like "chakra"); *Vērta* → **Siūlra** (Lithuanian *verta* means "worth it").
 
+Corrections to the Page X phrase (2026-12-22, Ruta): *Atverai* → **Ilšvėra**, *Aš* → **mi**, and *dėl* dropped, because all three were plain Lithuanian. Ruta wants the tongue to sound elven and unknown, but it still takes nothing from Tolkien.
+
 ## Ritual phrases
 - **IX. Hushtread**, gathering on the first snow: ***"Sekra mi. Nė žymra."*** — "Follow me. Leave no trace." Whispered; the camera stays on her lips on the last word.
+- **X. Stillheart**, at the oak: Madame ***"Ilšvėra… Mi vēla nelvės."*** — "Open… I come for the child." Those under the roots: ***"Kā dovara?"*** — "What will you give?"
 
 ## True names
 | Plant | True name | Say it | Meaning |
 |---|---|---|---|
 | VIII. Tihorost | **Šilšaknė** | SHIL-shak-neh | "root of silence" |
 | IX. Hushtread | **Tylvėža** | TIL-veh-zha | "the quiet track" |
+| X. Stillheart | **Šelvara** | shel-VA-ra | "the price paid to the roots" |
 
 Correction: Nayara's first name for Hushtread, *Nėšalva*, was replaced because to Russian-speaking viewers it sounds like a crude word. Tihorost's *Šilnašak* became **Šilšaknė** so it follows the new word for root.
 
