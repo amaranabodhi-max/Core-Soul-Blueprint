@@ -39,6 +39,8 @@ Pale grey-green, as if made of bog water, crushed leaves and ash. Only true name
 | child ("for the child": nelvės) | Nelvė | NEL-veh |
 | payment, offering | Dovara | do-VA-ra |
 | what | Kā | KAH |
+| colour | Raudra | ROWD-ra |
+| eyes | Akrū | AK-roo |
 
 Corrections to Nayara's first list (2026-12-12): *Šakra* → **Šaknė** (sounded like "chakra"); *Vērta* → **Siūlra** (Lithuanian *verta* means "worth it").
 
@@ -54,6 +56,7 @@ Corrections to the Page X phrase (2026-12-22, Ruta): *Atverai* → **Ilšvėra**
 | VIII. Tihorost | **Šilšaknė** | SHIL-shak-neh | "root of silence" |
 | IX. Hushtread | **Tylvėža** | TIL-veh-zha | "the quiet track" |
 | X. Stillheart | **Šelvara** | shel-VA-ra | "the price paid to the roots" |
+| XI. Blushthief | **Raudvelė** | rowd-VEH-leh | not given by Nayara; keep untranslated |
 
 Correction: Nayara's first name for Hushtread, *Nėšalva*, was replaced because to Russian-speaking viewers it sounds like a crude word. Tihorost's *Šilnašak* became **Šilšaknė** so it follows the new word for root.
 
