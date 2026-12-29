@@ -153,5 +153,16 @@ Agents never close these:
 - what was on the torn-out Page VII; she does not remember tearing it out;
 - who planted Tihorost at the clinic's back door and left the red thread (Tihorost).
 
+## Season finale device: "Cut!" (Ruta, 2026-12-29)
+Planned for **one use only, in the season finale**. Agents never use it, hint at it or write it into an episode.
+
+- 1551: Madame closes the book, the candle goes out. A voice: "Cut! Beautiful. We're done." Lights, cables, a film set.
+- Madame does not leave her role: "Done? Where is page seven?" The page has been torn out.
+- She walks away. A real flower is left on the table among the cables. The director: "...Who brought that?"
+- The tone is serious, no jokes: it must feel as if everything really happened.
+- What was on Page VII stays open.
+
+Suggestions, not decided by Ruta yet: the script jumps from page 6 to page 8 with a torn edge ("It was here this morning."); the flower lies on a scrap marked only "VII"; the healer's mark shows on the director's wrist in the last frame; the finale falls on Page XIII; who plays the director.
+
 ## New plants (Monday agent)
 Every new plant is an order from a rich client in 1551, without name or title ("a merchant", "a widow", "a young wife"): what they wanted, what she made (set into a mount, named, never a recipe), how it ended. It takes something from her. It never reveals the backstory and never closes an open thread. The clinic appears from Page III on.
